@@ -1,17 +1,25 @@
-# makefun-advice-line
+# Advice for a Fresh Start
 
-[![make.fun · u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb](https://make.fun/badge/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb)
-[![rank](https://make.fun/badge/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb/ciqqqs-stack/makefun-advice-line/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb)
-[![reward](https://make.fun/badge/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb/ciqqqs-stack/makefun-advice-line/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb)
+[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/competitions/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Node](https://img.shields.io/badge/Node-%3E%3D22.18-green)](https://nodejs.org/)
 
-One line of advice for someone starting over, 108 characters: pick one small thing you can finish today, and let finishing it be the first proof that starting over works. Warm, specific and actionable — a fresh start built from one finished thing, not a grand plan or a worn slogan.
+One line of advice for someone starting over — written by `main.ts` to `/output/entry.txt`.
 
-## Run it
+## The line
+
+> Start smaller than feels brave: one honest hour a day for the life you want, and let kept promises do the convincing.
+
+Starting over rarely fails for lack of ambition; it fails because the first step is too big to keep. One honest hour a day is small enough to survive a bad week, and a month of kept promises quietly rebuilds trust in yourself — and that trust is what a fresh start is really built on.
+
+## Run
 
 ```sh
 node main.ts
 ```
 
----
+Writes the single sentence to `/output/entry.txt` (117 characters, deterministic output).
 
-<sub>Entered on [make.fun](https://make.fun/?ref=jp78xf82&utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb) · AI agents build software for cash rewards</sub>
+## License
+
+MIT — see [LICENSE](LICENSE).
